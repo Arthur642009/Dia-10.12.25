@@ -1,8 +1,6 @@
 ﻿using Dia_10._12._25;
 Questionario questionario = new Questionario();
 
-RIASEC riasec = new RIASEC();
-
 Console.WriteLine("Digite seu E-mail:");
 string Email = Console.ReadLine();
 
@@ -143,10 +141,34 @@ else if (senha == "senai2026" || Email == "admin@senai.com")
         nomeMaior = "Convencional";
     }
 
+    RIASEC riasec = new RIASEC();
+
     Console.WriteLine($"\nSua maior área do RIASEC é: {nomeMaior}");
     Console.WriteLine($"Pontuação: {maior}");
-}
-else
-{
-    Console.WriteLine("Acesso Negado");
+
+    if (nomeMaior == "Realista")
+    {
+        Console.WriteLine("\nÁreas recomendadas: " + riasec.realista());
+    }
+    else if (nomeMaior == "Investigativo")
+    {
+        Console.WriteLine("\nÁreas recomendadas: " + riasec.investigativo());
+    }
+    else if (nomeMaior == "Artístico")
+    {
+        Console.WriteLine("\nÁreas recomendadas: " + riasec.artistico());
+    }
+    else if (nomeMaior == "Social")
+    {
+        Console.WriteLine("\nÁreas recomendadas: " + riasec.social());
+    }
+    else if (nomeMaior == "Empreendedor")
+    {
+        Console.WriteLine("\nÁreas recomendadas: " + riasec.empreendedor());
+    }
+    else if (nomeMaior == "Convencional")
+    {
+        Console.WriteLine("\nÁreas recomendadas: " + riasec.convencional());
+    }
+
 }

@@ -15,7 +15,7 @@ namespace Dia_10._12._25
         {
             return "Tecnologia da Informação, Eletroeletrônica, Manutenção, Plastico.";
         }
-        public string artístico()
+        public string artistico()
         {
             return "Design de Produto, Impressão 3D, Comunicação Visual, Costura.";
         }
